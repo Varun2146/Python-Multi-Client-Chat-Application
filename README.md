@@ -6,7 +6,7 @@ A simple real-time chat application built using Python socket programming and mu
 
 ✅ Real-time messaging
 
-✅ Multiple clients support
+✅ Supports multiple clients
 
 ✅ Client–Server architecture
 
@@ -36,7 +36,8 @@ chat-app/
 ⚙️ Prerequisites
 
 Python 3.x installed
-Check version:
+
+Check Python version:
 
 python --version
 
@@ -76,7 +77,7 @@ HOST = "SERVER_IP_ADDRESS"  # Example: 192.168.1.5
 PORT = 5555
 
 
-✔ All systems must be on the same Wi-Fi / LAN
+✔ All systems must be connected to the same Wi-Fi / LAN
 
 📸 Sample Output
 Server
@@ -131,4 +132,4 @@ Varun
 ISE Engineering Student
 Python | Networking | Backend Development
 
-⭐ If you like this project, don’t forget to star ⭐ the repository!
+⭐ If you like this project, don’t forget to star the repository!
